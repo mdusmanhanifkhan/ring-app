@@ -1,19 +1,54 @@
 @import "tailwindcss";
 
 @theme {
+  /* Background Colors */
   --color-background: #020307;
   --color-surface: #0c1420;
+  --color-surface-light: #121d2b;
+  --color-surface-hover: #192638;
 
+  /* Text Colors */
   --color-primary: #dce7f5;
   --color-secondary: #91a5bc;
   --color-muted: #8fa8c4;
+  --color-white: #ffffff;
 
+  /* Accent Colors */
   --color-accent: #a78554;
   --color-accent-light: #c5a875;
+  --color-accent-dark: #80633c;
 
+  /* Border Colors */
   --color-border-subtle: rgba(255, 255, 255, 0.08);
+  --color-border-medium: rgba(255, 255, 255, 0.14);
+  --color-border-strong: rgba(255, 255, 255, 0.22);
+  --color-border-accent: rgba(167, 133, 84, 0.35);
+  /* Hero Glow Colors */
+  --color-glow: rgba(33, 82, 141, 0.42);
+  --color-glow-soft: rgba(33, 82, 141, 0.16);
 
+  /* Shadows */
   --shadow-luxury: 0 20px 60px rgba(0, 0, 0, 0.25);
+  --shadow-card: 0 15px 40px rgba(0, 0, 0, 0.18);
+  --shadow-dropdown: 0 15px 40px rgba(0, 0, 0, 0.2);
+  --shadow-accent: 0 10px 35px rgba(167, 133, 84, 0.15);
+
+  /* Gradients */
+  --background-image-gradient-main: linear-gradient(
+    135deg,
+    #020307 0%,
+    #0c1420 100%
+  );
+  --background-image-gradient-accent: linear-gradient(
+    135deg,
+    #a78554 0%,
+    #c5a875 100%
+  );
+  --background-image-gradient-surface: linear-gradient(
+    180deg,
+    #0c1420 0%,
+    #020307 100%
+  );
 
   --breakpoint-*: initial;
   --breakpoint-sm: 480px;

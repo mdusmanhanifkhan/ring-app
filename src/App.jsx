@@ -11,6 +11,7 @@ import Newsletter from "./components/sections/Newsletter";
 import Footer from "./components/universal/Footer";
 import Glow from "./components/universal/Glow";
 import Header from "./components/universal/Header";
+import CursorGlow from "./components/universal/CursorGlow";
 
 function App() {
   const eclipseSectionRef = useRef(null);
@@ -165,13 +166,14 @@ function App() {
 
   return (
     <div className="flex flex-col overflow-clip relative h-auto">
+      <CursorGlow/>
       <Glow style={"-right-80 top-237.5 w-142 h-142"} />
       <Glow style={"-left-80 top-362.5 w-100 h-100"} />
 
-      <div className="h-full w-full">
-        <Header />
+      <Header />
+   
         <HeroSection sectionRef={sectionRef} ringRef={ringRef} />
-      </div>
+      
       <CollectionIntro />
       <Craftsmanship
         sunCircleRef={sunCircleRef}
