@@ -1,4 +1,4 @@
-import { useEffect, useRef } from "react";
+
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -6,176 +6,159 @@ import RingModel from "../../3d-model/RingModel";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const HeroSection = () => {
-  const sectionRef = useRef(null);
-  const ringRef = useRef(null);
+const HeroSection = ({sectionRef , ringRef}) => {
 
-  useEffect(() => {
-    const mm = gsap.matchMedia();
 
-    mm.add(
-      {
-        desktop: "(min-width: 768px)",
-        mobile: "(max-width: 767px)",
-      },
-      (context) => {
-        const { desktop } = context.conditions;
 
-        const tl = gsap.timeline({
-          defaults: {
-            ease: "none",
-          },
-
-          scrollTrigger: {
-            trigger: sectionRef.current,
-            start: "top top",
-            end: "+=3000",
-            scrub: true,
-          },
-        });
-
-        if (desktop) {
-          // Desktop
-          tl.to(ringRef.current, {
-            x: 400,
-            y: 600,
-          })
-            .to(ringRef.current, {
-              x: 0,
-              y: 1300,
-            })
-            .to(ringRef.current, {
-              x: 0,
-              y: 1950,
-            })
-            .to(ringRef.current, {
-              x: 0,
-              y: 2800,
-            });
-        } else {
-          // Mobile
-          tl.to(ringRef.current, {
-            x: 0,
-            y: 800,
-          })
-            .to(ringRef.current, {
-              x: 0,
-              y: 1400,
-            })
-            .to(ringRef.current, {
-              x: 0,
-              y: 1500,
-            })
-            .to(ringRef.current, {
-              x: 0,
-              y: 1500,
-            })
-            .to(ringRef.current, {
-              x: 0,
-              y: 1500,
-            });
-        }
-      },
-      sectionRef,
-    );
-
-    return () => mm.revert();
-  }, []);
 
   return (
-    <div ref={sectionRef} className="relative h-[60vh] md:h-screen w-full">
-      {/* Background Glow */}
+    <section
+      ref={sectionRef}
+      className="
+        relative isolate
+        min-h-[100svh] w-full
+        bg-background text-primary
+      "
+    >
+      {/* Background glow */}
       <div
+        aria-hidden="true"
         className="
-            absolute
-            -top-12
-            left-1/2
-            h-125
-            w-full
-            -translate-x-1/2
-            bg-[radial-gradient(circle,rgba(33,82,141,0.6)_0%,rgba(33,82,141,0.3)_20%,rgba(0,0,0,0)_120%)]
-            blur-2xl
-          "
+          pointer-events-none absolute inset-x-0 top-0 z-0
+          mx-auto h-[55svh] max-h-[42rem] w-full max-w-6xl
+          rounded-full
+          bg-[radial-gradient(ellipse_at_center,rgba(33,82,141,0.42)_0%,rgba(33,82,141,0.16)_40%,transparent_72%)]
+          blur-3xl
+        "
       />
 
-      {/* Background Dots */}
+      {/* Background dots */}
       <div
+        aria-hidden="true"
         className="
-            absolute
-            left-1/2
-            top-[-10%]
-            -translate-x-1/2
-          "
+          pointer-events-none absolute inset-x-0 top-0 z-0
+          flex justify-center overflow-hidden
+        "
       >
-        <div className="h-130 w-232.75">
-          <img
-            src="/images/bg-dot.png"
-            alt=""
-            className="h-full w-full object-contain"
-          />
-        </div>
-      </div>
-
-      {/* Bottom Rainbow */}
-      <div className="hidden md:block">
         <img
-          src="/images/white-rainbow.png"
+          src="/images/bg-dot.png"
           alt=""
-          className="absolute md:bottom-0 w-full"
+          className="h-auto w-[min(100%,58rem)] object-contain opacity-80"
         />
       </div>
 
-      {/* Hero Content */}
+      {/* Bottom rainbow */}
       <div
-        className="relative z-10 flex flex-col gap-2 items-center justify-center pt-25 md:pt-30 lg:pt-46 text-white
-          "
+        aria-hidden="true"
+        className="
+          pointer-events-none absolute inset-x-0 bottom-0 z-0
+          hidden overflow-hidden md:block
+        "
       >
-        <span className="text-[9px] font-medium uppercase tracking-[0.35em] text-muted sm:text-[11px] sm:tracking-[0.4em]">
-          Timeless • Refined • Iconic
+        <img
+          src="/images/white-rainbow.png"
+          alt=""
+          className="h-auto w-full object-contain object-bottom"
+        />
+      </div>
+
+      {/* Hero content */}
+      <div
+        className="
+          relative z-30 mx-auto flex w-full max-w-7xl
+          flex-col items-center px-4
+          pt-[clamp(5.5rem,12svh,9rem)]
+          text-center sm:px-6 md:px-8 lg:px-12
+        "
+      >
+        <span
+          className="
+            text-[0.625rem] font-medium uppercase
+            tracking-[0.3em] text-muted
+            sm:text-xs sm:tracking-[0.4em]
+          "
+        >
+          Timeless <span aria-hidden="true">•</span> Refined{" "}
+          <span aria-hidden="true">•</span> Iconic
         </span>
 
-        <h1 className="max-w-5xl text-center font-serif text-[32px] font-semibold italic leading-[1.05] tracking-[-0.04em] text-primary sm:text-[56px] md:text-[68px] lg:text-[76px]">
+        <h1
+          className="
+            mt-4 max-w-5xl font-serif font-semibold italic
+            text-primary
+            text-[clamp(2rem,5vw,4.75rem)]
+            leading-[1.05] tracking-[-0.045em]
+          "
+        >
           Crafted to Be
           <span className="text-accent"> Your Forever</span>
         </h1>
 
         <p
-          className="max-w-2xl text-center text-[12px] leading-6 text-secondary sm:text-[15px] sm:leading-7 md:text-[16px]
-            "
+          className="
+            mt-4 max-w-xl text-secondary
+            text-[clamp(0.8rem,1.2vw,1rem)]
+            leading-relaxed sm:mt-5 sm:leading-7
+          "
         >
           Discover beautifully crafted engagement and fine jewelry rings
           designed to celebrate the moments that last a lifetime.
         </p>
       </div>
 
-      {/* 3D Ring */}
-      <div className="relative h-full w-full">
-        <div
-          ref={ringRef}
-          className="absolute -top-32 md:-top-80 z-10 md:z-40 h-full w-full scale-[0.9] md:scale-100"
-        >
-          <RingModel />
-        </div>
-
-        {/* Ring Light */}
+      {/* Ring lighting */}
+      <div
+        aria-hidden="true"
+        className="
+          pointer-events-none absolute
+          bottom-[3%] left-1/2 z-10
+          w-[min(70vw,32rem)]
+          -translate-x-1/2
+          sm:w-[min(60vw,36rem)]
+          lg:w-[min(42vw,39rem)]
+        "
+      >
         <svg
-          width="633"
-          height="1211"
           viewBox="0 0 633 1211"
-          fill="none"
           xmlns="http://www.w3.org/2000/svg"
-          className="
-              absolute
-              left-1/2
-              top-[-70%]
-              z-0
-              -translate-x-1/2
-            "
+          className="h-auto w-full"
+          preserveAspectRatio="xMidYMid meet"
         >
           <use href="/svg/ring-light.svg#ring-light" />
         </svg>
       </div>
-    </div>
+
+      {/* Ring wrapper */}
+      <div
+        className="
+          pointer-events-none absolute
+          inset-x-0 bottom-0 z-50
+          flex justify-center
+        "
+      >
+        {/* GSAP moves this div */}
+        <div
+          ref={ringRef}
+          className="
+            relative flex shrink-0 items-end justify-center
+            h-[min(65svh,34rem)]
+            w-[min(100vw,34rem)]
+            sm:h-[min(65svh,39rem)]
+            sm:w-[min(85vw,39rem)]
+            md:h-[min(68svh,43rem)]
+            md:w-[min(78vw,43rem)]
+            lg:h-[min(72svh,48rem)]
+            lg:w-[min(65vw,48rem)]
+            xl:h-[min(74svh,52rem)]
+            xl:w-[min(58vw,52rem)]
+          "
+        >
+          <div className="absolute inset-0 h-full w-full">
+            <RingModel />
+          </div>
+        </div>
+      </div>
+    </section>
   );
 };
 

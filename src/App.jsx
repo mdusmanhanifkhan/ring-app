@@ -1,11 +1,10 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useLayoutEffect, useRef } from "react";
 import "./App.css";
 import HeroSection from "./components/universal/HeroSection";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
 import CollectionIntro from "./components/sections/CollectionIntro";
 import Craftsmanship from "./components/sections/Craftsmanship";
-import FeaturedCollection from "./components/sections/FeaturedCollection";
 import BestSellers from "./components/sections/BestSellers";
 import CraftedToPerfection from "./components/sections/CraftedToPerfection";
 import Newsletter from "./components/sections/Newsletter";
@@ -15,7 +14,7 @@ import Header from "./components/universal/Header";
 
 function App() {
   const eclipseSectionRef = useRef(null);
-  // const sunCircleRef = useRef(null);
+  const sunCircleRef = useRef(null);
   const ringWrapperRef = useRef(null);
 
   const galleryRef = useRef(null);
@@ -56,32 +55,32 @@ function App() {
         },
       );
 
-      // tl.fromTo(
-      //   sunCircleRef.current,
-      //   {
-      //     scale: 1.4,
-      //     opacity: 0,
-      //   },
-      //   {
-      //     scale: 1,
-      //     opacity: 1,
-      //     duration: 0.25,
-      //     ease: "none",
-      //   },
-      //   "<",
-      // );
+      tl.fromTo(
+        sunCircleRef.current,
+        {
+          scale: 1.4,
+          opacity: 0,
+        },
+        {
+          scale: 1,
+          opacity: 1,
+          duration: 0.25,
+          ease: "none",
+        },
+        "<",
+      );
 
-      // tl.to(sunCircleRef.current, {
-      //   scale: 1.5,
-      //   duration: 0.2,
-      //   ease: "none",
-      // });
+      tl.to(sunCircleRef.current, {
+        scale: 1.5,
+        duration: 0.2,
+        ease: "none",
+      });
 
-      // tl.to(sunCircleRef.current, {
-      //   scale: 1.55,
-      //   duration: 0.2,
-      //   ease: "none",
-      // });
+      tl.to(sunCircleRef.current, {
+        scale: 1.55,
+        duration: 0.2,
+        ease: "none",
+      });
 
       // ==========================================
       // HORIZONTAL PRODUCT SCROLL
@@ -124,21 +123,60 @@ function App() {
     };
   }, []);
 
+  const sectionRef = useRef(null);
+  const ringRef = useRef(null);
+
+  useLayoutEffect(() => {
+    const ctx = gsap.context(() => {
+      const tl = gsap.timeline({
+        defaults: {
+          ease: "none",
+        },
+
+        scrollTrigger: {
+          trigger: sectionRef.current,
+          start: "top top",
+          end: "+=1800",
+          scrub: true,
+        },
+      });
+
+      // Step 1: Hero → Second section (right)
+      tl.to(ringRef.current, {
+        x: 300,
+        y: 500,
+      });
+
+      // Step 2: Second section → Center and down
+      tl.to(ringRef.current, {
+        x: 0,
+        y: 900,
+      });
+
+      // Step 3: Third section → Continue down
+      tl.to(ringRef.current, {
+        x: 0,
+        y: 1400,
+      });
+    }, sectionRef);
+
+    return () => ctx.revert();
+  }, []);
+
   return (
-    <div className="flex flex-col md:gap-30 overflow-clip relative h-auto">
+    <div className="flex flex-col overflow-clip relative h-auto">
       <Glow style={"-right-80 top-237.5 w-142 h-142"} />
       <Glow style={"-left-80 top-362.5 w-100 h-100"} />
 
       <div className="h-full w-full">
         <Header />
-        <HeroSection />
+        <HeroSection sectionRef={sectionRef} ringRef={ringRef} />
       </div>
       <CollectionIntro />
       <Craftsmanship
-        // sunCircleRef={sunCircleRef}
+        sunCircleRef={sunCircleRef}
         ringWrapperRef={ringWrapperRef}
       />
-      <FeaturedCollection ringWrapperRef={ringWrapperRef} />
       <section className="relative z-20 bg-[#111]">
         <CraftedToPerfection />
         <BestSellers

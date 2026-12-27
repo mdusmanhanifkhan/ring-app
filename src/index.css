@@ -1,24 +1,27 @@
 @import "tailwindcss";
 
 @theme {
-  /* Background */
   --color-background: #020307;
   --color-surface: #0c1420;
 
-  /* Text */
   --color-primary: #dce7f5;
   --color-secondary: #91a5bc;
   --color-muted: #8fa8c4;
 
-  /* Brand */
   --color-accent: #a78554;
   --color-accent-light: #c5a875;
 
-  /* Borders */
   --color-border-subtle: rgba(255, 255, 255, 0.08);
 
-  /* Shadows */
   --shadow-luxury: 0 20px 60px rgba(0, 0, 0, 0.25);
+
+  --breakpoint-*: initial;
+  --breakpoint-sm: 480px;
+  --breakpoint-md: 768px;
+  --breakpoint-tablet: 1024px;
+  --breakpoint-lg: 1080px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1536px;
 }
 
 html {
@@ -29,7 +32,7 @@ body {
   margin: 0;
   min-width: 320px;
   background: var(--color-background);
-  color: var(--color-text-primary);
+  color: var(--color-primary);
   font-family: Inter, system-ui, sans-serif;
 }
 
@@ -48,5 +51,5 @@ a {
 }
 
 .container {
-  @apply mx-auto w-full max-w-360 px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12 2xl:px-16;
+  @apply mx-auto w-full max-w-[1440px] px-4 sm:px-6 md:px-8 lg:px-10 xl:px-12 2xl:px-16;
 }

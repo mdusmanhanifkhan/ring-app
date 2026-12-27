@@ -5,7 +5,7 @@ const FeaturedCollection = ({ ringWrapperRef }) => {
       <div className=" pointer-events-none absolute left-1/2 top-1/2 h-[350px] w-[350px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[#d6b477]/[0.025] blur-[100px] sm:h-[450px] sm:w-[450px] lg:h-[620px] lg:w-[620px] " />
       {/* Very subtle side glow */}
       <div className=" pointer-events-none absolute left-1/2 top-1/2 h-[250px] w-[500px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-[radial-gradient(ellipse,rgba(214,180,119,0.035)_0%,transparent_70%)] sm:h-[300px] sm:w-[700px] lg:h-[400px] lg:w-[900px] " />
-      <div className=" relative z-20 mx-auto flex min-h-screen w-full max-w-7xl flex-col items-center justify-center gap-10 px-5 py-12 sm:gap-12 sm:px-8 lg:flex-row lg:gap-10 lg:px-8 lg:py-0 xl:gap-16 ">
+      <div className=" relative z-20 mx-auto flex min-h-screen w-full max-w-[85rem] flex-col items-center justify-center gap-10 px-5 py-12 sm:gap-12 sm:px-8 lg:flex-row lg:gap-10 lg:px-8 lg:py-0 xl:gap-16 ">
         {/* ================================= LEFT CONTENT ================================= */}
         <div className=" flex w-full flex-col items-center text-center text-white lg:w-[30%] lg:items-start lg:text-left ">
           {/* Label */}

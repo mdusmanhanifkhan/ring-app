@@ -2,7 +2,7 @@ const Craftsmanship = ({ eclipseSectionRef, ringWrapperRef }) => {
   return (
     <section
       ref={eclipseSectionRef}
-      className="relative md:min-h-screen w-full overflow-hidden"
+      className="relative xl:min-h-screen w-full overflow-hidden"
     >
       {/* Subtle Background Atmosphere */}
       <div className="pointer-events-none absolute left-1/2 top-[45%] h-150 w-150 -translate-x-1/2 rounded-full bg-[#c9a86a]/[0.035] blur-[140px]" />
@@ -21,9 +21,7 @@ const Craftsmanship = ({ eclipseSectionRef, ringWrapperRef }) => {
         {/* Heading */}
         <h2 className="text-5xl font-light leading-[1.05] tracking-[-0.03em] text-white md:text-6xl">
           Crafted to
-          <span className="font-serif italic text-[#d6b477]">
-            {" "}Perfection
-          </span>
+          <span className="font-serif italic text-[#d6b477]"> Perfection</span>
         </h2>
 
         {/* Decorative Divider */}
@@ -41,9 +39,10 @@ const Craftsmanship = ({ eclipseSectionRef, ringWrapperRef }) => {
       </div>
 
       {/* Ring and Eclipse */}
-      <div className="relative mx-auto mt-90 h-[520px] w-[520px] md:h-[600px] md:w-[600px]">
+
+      <div className="relative mx-auto mt-20 flex h-[600px] w-full items-center justify-center">
         {/* Eclipse Circle */}
-        <div className="pointer-events-none relative z-0 h-[400px] w-[400px] -translate-y-1/2 rounded-full md:h-[370px] md:w-[370px] xl:h-[650px] xl:w-[650px]">
+        <div className="pointer-events-none absolute left-1/2 top-1/2 z-0 h-[400px] w-[400px] -translate-x-1/2 -translate-y-1/2 rounded-full md:h-[550px] md:w-[550px] xl:h-[650px] xl:w-[650px]">
           {/* Inner Glow */}
           <div className="absolute inset-0 rounded-full bg-[radial-gradient(circle,rgba(214,180,119,0.08)_35%,rgba(214,180,119,0.32)_58%,rgba(214,180,119,0.12)_70%,transparent_78%)] blur-xl" />
 
@@ -60,9 +59,9 @@ const Craftsmanship = ({ eclipseSectionRef, ringWrapperRef }) => {
         {/* 3D Ring Wrapper */}
         <div
           ref={ringWrapperRef}
-          className="absolute left-1/2 top-[53%] z-10 flex h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 items-center justify-center"
+          className="absolute left-1/2 top-1/2 flex h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 items-center justify-center"
         >
-          {/* Place your existing 3D Canvas / Ring Model here */}
+          
         </div>
       </div>
     </section>
