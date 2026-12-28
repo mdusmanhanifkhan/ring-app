@@ -1,0 +1,34 @@
+{
+  "navigation": [
+    {
+      "label": "Home",
+      "href": "/"
+    },
+    {
+      "label": "About Us",
+      "href": "#about"
+    },
+    {
+      "label": "Products",
+      "href": "#products"
+    },
+    {
+      "label": "Contact Us",
+      "href": "#contact"
+    }
+  ],
+  "actions": [
+    {
+      "label": "Search",
+      "id": "search"
+    },
+    {
+      "label": "Account",
+      "id": "account"
+    },
+    {
+      "label": "Shopping bag",
+      "id": "shopping-bag"
+    }
+  ]
+}
