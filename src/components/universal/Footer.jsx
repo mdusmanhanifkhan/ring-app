@@ -1,3 +1,9 @@
+import {
+  FaFacebook,
+  FaSquareInstagram,
+  FaSquareXTwitter,
+} from "react-icons/fa6";
+
 const Footer = () => {
   return (
     <footer className="relative overflow-hidden bg-[#0b0b0b]">
@@ -53,14 +59,14 @@ const Footer = () => {
               rounded-full
               border
               border-white/10
-              text-xs
+              text-md
               text-white/50
               transition
               hover:border-[#d6b477]/50
               hover:text-[#d6b477]
             "
               >
-                IG
+                <FaSquareXTwitter />
               </a>
 
               <a
@@ -74,14 +80,14 @@ const Footer = () => {
               rounded-full
               border
               border-white/10
-              text-xs
+              text-md
               text-white/50
               transition
               hover:border-[#d6b477]/50
               hover:text-[#d6b477]
             "
               >
-                FB
+                <FaFacebook />
               </a>
 
               <a
@@ -95,14 +101,14 @@ const Footer = () => {
               rounded-full
               border
               border-white/10
-              text-xs
+              text-md
               text-white/50
               transition
               hover:border-[#d6b477]/50
               hover:text-[#d6b477]
             "
               >
-                PI
+                <FaSquareInstagram />
               </a>
             </div>
           </div>
@@ -307,7 +313,7 @@ const Footer = () => {
       "
         >
           <p className="text-[10px] uppercase tracking-[0.2em] text-white/25">
-            © 2027 Zevora Jewelry. All rights reserved.
+            © 2027 Zevora Atelier. All rights reserved.
           </p>
 
           <div className="flex items-center gap-6">
