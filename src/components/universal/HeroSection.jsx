@@ -1,4 +1,3 @@
-
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -44,16 +43,14 @@ const HeroSection = ({ sectionRef, ringRef }) => {
         </div>
 
         {/* Hero content */}
-        <div
-          className="relative z-30 mx-auto flex w-full max-w-7xl flex-col items-center px-4 pt-[clamp(5.5rem,12svh,9rem)] text-center sm:px-6 md:px-8 lg:px-12"
-        >
+        <div className="relative z-30 mx-auto flex w-full max-w-7xl flex-col items-center px-4 pt-[clamp(5.5rem,12svh,9rem)] text-center sm:px-6 md:px-8 lg:px-12">
           <span className="text-[0.625rem] font-medium uppercase tracking-[0.3em] text-muted sm:text-xs sm:tracking-[0.4em]">
             Timeless <span aria-hidden="true">•</span> Refined{" "}
             <span aria-hidden="true">•</span> Iconic
           </span>
 
           <h1 className="mt-4 max-w-5xl font-serif font-semibold italic text-primary text-[clamp(2rem,5vw,4.75rem)] leading-[1.05] tracking-[-0.045em]">
-            Crafted to Be
+            𝓩𝓔́<span className="text-accent-light">𝓥𝓞</span>𝓡𝓐 Crafted to Be
             <span className="text-accent"> Your Forever</span>
           </h1>
 

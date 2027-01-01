@@ -166,14 +166,14 @@ function App() {
 
   return (
     <div className="flex flex-col overflow-clip relative h-auto">
-      <CursorGlow/>
+      <CursorGlow />
       <Glow style={"-right-80 top-237.5 w-142 h-142"} />
       <Glow style={"-left-80 top-362.5 w-100 h-100"} />
 
       <Header />
-   
-        <HeroSection sectionRef={sectionRef} ringRef={ringRef} />
-      
+
+      <HeroSection sectionRef={sectionRef} ringRef={ringRef} />
+
       <CollectionIntro />
       <Craftsmanship
         sunCircleRef={sunCircleRef}

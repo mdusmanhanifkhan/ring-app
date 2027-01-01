@@ -1,5 +1,5 @@
 import Card from "../universal/Card";
-import ringImage from "/images/ring.png";
+import ring from "../../data/productData.json";
 
 const BestSellers = ({ gallerySectionRef, galleryRef }) => {
   return (
@@ -16,7 +16,6 @@ const BestSellers = ({ gallerySectionRef, galleryRef }) => {
       {/* TITLE */}
 
       <div className="relative z-10 mx-auto w-full max-w-5xl px-6 text-center">
-
         {/* Label */}
         <p className="text-[11px] font-medium uppercase tracking-[0.4em] text-[#d6b477]">
           Best Seller
@@ -31,9 +30,7 @@ const BestSellers = ({ gallerySectionRef, galleryRef }) => {
         <div className="mt-5 flex items-center justify-center gap-3">
           <span className="h-px w-12 bg-[#d6b477]/40" />
 
-          <span className="text-[9px] text-[#d6b477]">
-            ✦
-          </span>
+          <span className="text-[9px] text-[#d6b477]">✦</span>
 
           <span className="h-px w-12 bg-[#d6b477]/40" />
         </div>
@@ -48,14 +45,12 @@ const BestSellers = ({ gallerySectionRef, galleryRef }) => {
       {/* HORIZONTAL PRODUCT TRACK */}
 
       <div className="relative z-10 mt-8 w-full overflow-hidden sm:mt-10 md:mt-12">
-
         <div
           ref={galleryRef}
           className="flex w-max gap-4 px-4 sm:gap-5 sm:px-6 md:gap-6 md:px-[6vw] my-3"
         >
-          {Array.from({ length: 10 }).map((_, index) => (
-
-          <Card  ringImage={ringImage} index={index} />
+          {ring.map((elem, index) => (
+            <Card elem={elem} index={index} />
           ))}
         </div>
       </div>
@@ -63,16 +58,13 @@ const BestSellers = ({ gallerySectionRef, galleryRef }) => {
       {/* BOTTOM SCROLL INDICATOR */}
 
       <div className="relative z-10 mt-10 flex items-center justify-center gap-4">
-
         <span className="h-px w-12 bg-white/10" />
 
         <span className="text-[10px] uppercase tracking-[0.35em] text-white/25">
           Scroll to explore
         </span>
 
-        <span className="text-sm text-[#d6b477]">
-          →
-        </span>
+        <span className="text-sm text-[#d6b477]">→</span>
 
         <span className="h-px w-12 bg-white/10" />
       </div>

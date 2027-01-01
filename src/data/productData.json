@@ -1,0 +1,101 @@
+[
+  {
+    "id": 1,
+    "image": "/images/product-images/violet-twist-diamond-engagement-ring.webp",
+    "alt": "Elegant violet gemstone twist engagement ring with sparkling diamond accents",
+    "title": "Violet Twist",
+    "subtitle": "Diamond Engagement Ring",
+    "description": "A graceful violet-inspired design with a delicate twist and brilliant diamond details.",
+    "price": "1,850"
+  },
+  {
+    "id": 2,
+    "image": "/images/product-images/rose-gold-crossover-diamond-ring.webp",
+    "alt": "Rose gold crossover ring featuring sparkling diamonds along its elegant bands",
+    "title": "Rose Crossover",
+    "subtitle": "Diamond Ring",
+    "description": "A beautiful crossover design combining warm rose gold with radiant diamond accents.",
+    "price": "1,450"
+  },
+  {
+    "id": 3,
+    "image": "/images/product-images/twisting-pave-diamond-solitaire-ring.webp",
+    "alt": "Twisting pavé diamond solitaire ring with a brilliant central stone",
+    "title": "Twisting Pavé",
+    "subtitle": "Diamond Solitaire Ring",
+    "description": "A timeless solitaire enhanced by delicate twisting details and shimmering pavé diamonds.",
+    "price": "2,250"
+  },
+  {
+    "id": 4,
+    "image": "/images/product-images/asymmetrical-gold-diamond-solitaire-ring.webp",
+    "alt": "Modern asymmetrical gold solitaire ring with a sparkling diamond centerpiece",
+    "title": "Golden Asymmetry",
+    "subtitle": "Diamond Solitaire Ring",
+    "description": "A distinctive asymmetrical silhouette that brings a modern touch to classic elegance.",
+    "price": "1,950"
+  },
+  {
+    "id": 5,
+    "image": "/images/product-images/amethyst-flower-halo-ring.webp",
+    "alt": "Purple amethyst flower halo ring surrounded by delicate sparkling stones",
+    "title": "Amethyst Bloom",
+    "subtitle": "Flower Halo Ring",
+    "description": "Inspired by the beauty of a blooming flower, featuring a rich amethyst center and radiant halo.",
+    "price": "1,650"
+  },
+  {
+    "id": 6,
+    "image": "/images/product-images/platinum-princess-cut-diamond-halo-ring.webp",
+    "alt": "Platinum princess-cut diamond halo ring with a brilliant surrounding diamond setting",
+    "title": "Royal Princess",
+    "subtitle": "Platinum Diamond Halo Ring",
+    "description": "A sophisticated princess-cut centerpiece framed by a luminous halo of diamonds.",
+    "price": "3,450"
+  },
+  {
+    "id": 7,
+    "image": "/images/product-images/pear-amethyst-infinity-twist-ring.webp",
+    "alt": "Pear-shaped purple amethyst ring with an elegant infinity twist band",
+    "title": "Amethyst Infinity",
+    "subtitle": "Pear Gemstone Ring",
+    "description": "A graceful pear-shaped amethyst meets an infinity-inspired band for a timeless finish.",
+    "price": "1,750"
+  },
+  {
+    "id": 8,
+    "image": "/images/product-images/rose-gold-heart-solitaire-ring.webp",
+    "alt": "Romantic rose gold heart solitaire ring with a delicate polished band",
+    "title": "Golden Heart",
+    "subtitle": "Rose Gold Solitaire Ring",
+    "description": "A romantic heart-inspired centerpiece set in warm rose gold for a delicate statement.",
+    "price": "1,250"
+  },
+  {
+    "id": 9,
+    "image": "/images/product-images/twisting-oval-diamond-solitaire-ring.webp",
+    "alt": "Oval diamond solitaire ring featuring an elegant twisting band",
+    "title": "Oval Elegance",
+    "subtitle": "Twist Diamond Ring",
+    "description": "An elegant oval diamond paired with a flowing twist band for a refined look.",
+    "price": "2,150"
+  },
+  {
+    "id": 10,
+    "image": "/images/product-images/luxurious-gold-sapphire-twist-ring.webp",
+    "alt": "Luxurious gold twist ring featuring a deep blue sapphire gemstone",
+    "title": "Sapphire Royale",
+    "subtitle": "Gold Twist Ring",
+    "description": "A captivating blue sapphire surrounded by a luxurious gold twist design.",
+    "price": "2,650"
+  },
+  {
+    "id": 11,
+    "image": "/images/product-images/ornate-purple-gemstone-halo-ring.webp",
+    "alt": "Ornate purple gemstone halo ring with an intricate decorative setting",
+    "title": "Purple Majesty",
+    "subtitle": "Gemstone Halo Ring",
+    "description": "An ornate design showcasing a rich purple gemstone framed by a beautifully detailed halo.",
+    "price": "2,450"
+  }
+]
