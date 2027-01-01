@@ -42,7 +42,7 @@ const Craftsmanship = ({ eclipseSectionRef, ringWrapperRef }) => {
 
       <div className="relative mx-auto mt-20 flex h-[600px] w-full items-center justify-center">
         {/* Eclipse Circle */}
-        <div className="pointer-events-none absolute left-1/2 top-1/2 z-0 h-[400px] w-[400px] -translate-x-1/2 -translate-y-1/2 rounded-full md:h-[550px] md:w-[550px] xl:h-[650px] xl:w-[650px]">
+        <div className="pointer-events-none absolute left-1/2 top-1/2 -z-10 h-[400px] w-[400px] -translate-x-1/2 -translate-y-1/2 rounded-full md:h-[550px] md:w-[550px] xl:h-[650px] xl:w-[650px]">
           {/* Inner Glow */}
           <div className="absolute inset-0 rounded-full bg-[radial-gradient(circle,rgba(214,180,119,0.08)_35%,rgba(214,180,119,0.32)_58%,rgba(214,180,119,0.12)_70%,transparent_78%)] blur-xl" />
 
@@ -60,9 +60,7 @@ const Craftsmanship = ({ eclipseSectionRef, ringWrapperRef }) => {
         <div
           ref={ringWrapperRef}
           className="absolute left-1/2 top-1/2 flex h-[500px] w-[500px] -translate-x-1/2 -translate-y-1/2 items-center justify-center"
-        >
-          
-        </div>
+        ></div>
       </div>
     </section>
   );

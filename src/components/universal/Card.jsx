@@ -1,4 +1,4 @@
-const Card = ({ elem, index }) => {
+const Card = ({ elem }) => {
   return (
     <div
       key={elem.id}
@@ -19,7 +19,7 @@ const Card = ({ elem, index }) => {
 
       <div className="relative z-10 flex min-w-0 flex-1 flex-col justify-center pr-4 sm:pr-5 md:pr-6 lg:pr-8">
         <span className="text-[8px] uppercase tracking-[0.25em] text-[#d6b477]/50 sm:text-[9px] sm:tracking-[0.3em] md:text-[10px]">
-          0{(index % 9) + 1}
+          {elem.id}
         </span>
 
         <h3 className="mt-2 font-serif text-[18px] font-medium leading-[1.15] text-white sm:mt-3 sm:text-xl md:text-lg">
